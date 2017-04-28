@@ -1,5 +1,8 @@
 > [framework/helpers/Helpers.php](https://github.com/Oyana/weborama/blob/master/framework/helpers/Helpers.php)
+
 > [framework/display/Display.php](https://github.com/Oyana/weborama/blob/master/framework/display/Display.php)
+
+> [framework/debug/Debug.php](https://github.com/Oyana/weborama/blob/master/framework/debug/Debug.php)
 
 Some handy helpers are available for you to use. They are global functions, that you can use everywhere, without restriction.
 
