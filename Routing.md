@@ -1,4 +1,3 @@
-# Route system 
 > [framework/routing/Routing.php](https://github.com/Oyana/weborama/blob/master/framework/routing/Routing.php)
 
 Weborama include a simple routing system that use the `routes.php` file to link URI and controller method.
